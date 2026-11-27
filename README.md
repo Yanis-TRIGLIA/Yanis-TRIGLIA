@@ -13,7 +13,7 @@
 
 ## 🚀 About Me
 
-- 🎓 Final year student in **Manager in Software Architecture and Information Systems Applications** at **CESI**
+- 🎓 Diplomate student in **Manager in Software Architecture and Information Systems Applications** at **CESI**
 - 💼 Full-stack development experience through **internships and work-study**
 - 🧠 Main stack: **Java / Spring Boot / Angular / React**
 - ⚙️ Also worked with **Laravel**, **Node.js**, **PostgreSQL**, **MongoDB**, **Docker**, **Kubernetes**
